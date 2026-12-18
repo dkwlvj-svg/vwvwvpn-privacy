@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>개인정보처리방침 — AzitX</h1>
-<p class="muted">최종 업데이트: 2026년 6월 18일</p>
+<p class="muted">최종 업데이트: 2026년 12월 19일</p>
 
 <p>본 방침은 <b>AzitX</b>(이하 "본 앱") 앱의 VPN 서비스 이용 시 수집·이용되는
 개인정보의 처리에 관한 내용을 설명합니다. 본 앱은 사용자의 인터넷 트래픽을 암호화된
@@ -26,22 +26,29 @@
 
 <h2>1. 수집하는 정보</h2>
 <ul>
-  <li><b>계정 정보</b>: 로그인 아이디 및 인증 토큰 — 계정 인증, 구독 상태 확인, 동시 접속 제한에 사용합니다.</li>
-  <li><b>기기 정보</b>: 기기 식별자, 기기 모델·이름, 운영체제 종류 및 버전 — 기기별 세션 관리 및 부정 사용 방지에 사용합니다.</li>
-  <li><b>사용량 데이터</b>: 송수신 트래픽 용량(바이트 수) — 구독 요금제의 사용량 측정 및 서비스 운영에 사용합니다.</li>
-  <li><b>결제 정보</b>: 구독 결제는 <b>Apple App Store / Google Play</b>를 통해 처리되며, 신용카드 등 결제 수단 정보는 본 앱이 직접 수집·저장하지 않습니다.</li>
+  <li><b>계정 정보</b>: 로그인 아이디 및 인증 토큰 — 계정 인증, 이용권 상태 확인, 동시 접속 제한에 사용합니다.</li>
+  <li><b>기기 정보</b>: 기기 식별자, 기기 모델·이름, 운영체제 종류 및 버전, 앱 버전 — 기기별 세션 관리 및 부정 사용 방지에 사용합니다.</li>
+  <li><b>이용 기록</b>: VPN 연결 상태, 연결·해제 시각, 연결 횟수(연결 버튼을 누른 횟수 포함), 송수신 트래픽 용량(바이트 수) — 서비스 운영과 사용량 측정에 사용합니다.</li>
+  <li><b>진단 기록</b>: 연결·해제 사유, 네트워크 전환, 앱의 메모리 사용량, 연결 엔진의 경고·오류, 영상 서비스 연결 횟수(사이트 이름 없이 횟수만) — 연결 품질 분석과 문제 해결에 사용합니다. VPN 연결 중 자동으로 전송됩니다.</li>
+  <li><b>설치된 VPN 앱 이름(안드로이드)</b>: 다른 앱이나 시스템이 VPN 연결을 끊었을 때에 한해, 기기에 설치된 VPN 기능이 있는 앱의 이름 — 연결이 끊긴 원인 분석에 사용합니다.</li>
+  <li><b>직접 보내는 로그(안드로이드)</b>: 앱의 "로그 보내기"를 직접 누른 경우에만, 위 진단 기록 전체와 함께 앱별 연결 횟수(앱 이름 포함)와 영상 서비스(유튜브 등) 연결 기록이 전송됩니다 — 문제 해결에 사용합니다.</li>
+  <li><b>이용권·결제 기록</b>: 이용권 구매와 쿠폰 사용 내역(상품, 일시, 앱 마켓의 주문 번호) — 이용권 지급과 관리에 사용합니다. 결제는 <b>Apple App Store / Google Play</b>를 통해 처리되며, 신용카드 등 결제 수단 정보는 본 앱이 직접 수집·저장하지 않습니다.</li>
+  <li><b>문의 내용</b>: "긴급 요청"과 "건의 사항"으로 보내신 글과 그때의 기기 정보 — 문의 처리에 사용합니다.</li>
 </ul>
 
-<h2>2. 수집하지 않는 정보</h2>
-<p>본 앱은 VPN을 통해 전달되는 사용자의 <b>웹 방문 기록, 검색어, 통신 내용, 트래픽의 실제 내용</b>을
-기록(로깅)하거나 저장하지 않습니다. VPN은 트래픽을 중계만 하며, 그 내용을 들여다보지 않습니다.</p>
+<h2>2. 수집하지 않는 정보와 접속 기록</h2>
+<p>본 앱은 VPN을 통해 전달되는 사용자의 <b>방문한 사이트의 이름, 검색어, 통신 내용</b>을
+서버에 기록(로깅)하거나 저장하지 않습니다. VPN은 트래픽을 중계만 하며, 그 내용을 들여다보지 않습니다.</p>
+<p>다만 서비스 장애 분석과 부정 사용 방지를 위해 VPN 서버의 <b>접속 기록(접속 시각, 계정, 목적지 IP 주소와 포트)</b>을
+최대 90일 보관한 뒤 자동으로 삭제합니다.</p>
 
 <h2>3. 정보의 이용 목적</h2>
 <ul>
   <li>VPN 연결 서비스 제공 및 유지</li>
-  <li>계정·구독 관리 및 동시 접속 기기 수 제한</li>
-  <li>구독 사용량 측정 및 청구</li>
-  <li>서비스 안정성 개선 및 부정 사용 방지</li>
+  <li>계정·이용권 관리 및 동시 접속 기기 수 제한</li>
+  <li>사용량 측정 및 이용권 관리</li>
+  <li>서비스 안정성 개선, 연결 품질 분석 및 부정 사용 방지</li>
+  <li>문의 처리</li>
 </ul>
 
 <h2>4. 정보의 공유</h2>
@@ -53,7 +60,8 @@
 <h2>5. 보관 및 파기</h2>
 <p>수집된 정보는 서비스 제공 및 계정 유지에 필요한 기간 동안 보관하며, 계정 해지 또는
 이용 목적 달성 시 지체 없이 파기합니다. 단, 관련 법령에서 일정 기간 보관을 요구하는
-경우 해당 기간 동안 보관합니다.</p>
+경우 해당 기간 동안 보관합니다. VPN 서버의 접속 기록은 최대 90일 보관하고, 진단 기록은 기기마다
+최근 기록 400개까지만 보관합니다(그보다 오래된 것은 자동으로 삭제됩니다).</p>
 
 <h2 id="delete">6. 계정 및 데이터 삭제</h2>
 <p><b>AzitX</b> 앱(개발자: SongYeongbae · 운영 주체: 아지트(Azit))의 사용자는 언제든지
@@ -62,7 +70,7 @@
   <li><b>요청 방법</b>: <a href="mailto:dkwlvj@gmail.com?subject=계정 삭제 요청">dkwlvj@gmail.com</a> 으로
       가입 시 사용한 <b>로그인 아이디</b>와 함께 "계정 삭제 요청"을 보내주시면, 본인 확인 후
       영업일 기준 7일 이내에 처리합니다.</li>
-  <li><b>삭제되는 데이터</b>: 계정 정보(로그인 아이디, 인증 토큰), 기기 정보, 사용량 데이터 등
+  <li><b>삭제되는 데이터</b>: 계정 정보(로그인 아이디, 인증 토큰), 기기 정보, 이용 기록, 진단 기록, 문의 내용 등
       본 앱이 보관 중인 모든 개인정보가 영구 삭제됩니다.</li>
   <li><b>보관되는 데이터</b>: 관련 법령에서 일정 기간 보관을 요구하는 정보(예: 전자상거래 관련 법령에 따른
       결제·거래 기록)는 해당 법정 보관 기간 동안만 보관한 뒤 지체 없이 파기하며, 그 외 데이터는 추가 보관하지 않습니다.</li>
@@ -83,14 +91,22 @@
 <hr>
 <h2 id="en">Privacy Policy (English summary)</h2>
 <p><b>AzitX</b> (app name) is a VPN app developed by <b>SongYeongbae</b> (operated under the brand <b>Azit</b>; website <a href="https://gk-vpn.com">https://gk-vpn.com</a>), matching the developer and listing on the Google Play Store and Apple App Store. AzitX is a VPN client that relays user internet traffic over an encrypted tunnel.
-We collect <b>account identifiers and an auth token</b> (for login, subscription, and concurrent-device limits),
-<b>device information</b> (device ID, model, OS version), and <b>traffic volume in bytes</b> (for subscription
-usage metering). We do <b>not</b> log or inspect the contents of your traffic, browsing history, or search queries.
-Subscription payments are processed by the Apple App Store / Google Play; we do not collect payment-method details.
+We collect <b>account identifiers and an auth token</b> (for login, access-pass status, and concurrent-device limits),
+<b>device information</b> (device ID, model, OS version, app version), <b>usage records</b> (connection state and times,
+number of connections, and traffic volume in bytes), and <b>diagnostic records</b> sent automatically while connected
+(connect/disconnect reasons, network changes, app memory use, engine warnings and errors, and a per-minute count of video-service
+connections without site names). On Android, when another app or the system stops the VPN, we also record the <b>names of installed
+apps that have VPN capability</b>; and only if you tap "Send logs" yourself, the full diagnostic log including per-app connection
+counts (with app names) and video-service connection records is sent. We keep <b>pass purchase and coupon records</b>
+(product, time, store order number) and the text of <b>support and suggestion messages</b> you send.
+We do <b>not</b> log or inspect the contents of your traffic, the names of sites you visit, or search queries. For outage analysis
+and abuse prevention, the VPN server keeps <b>connection logs (time, account, destination IP address and port) for up to 90 days</b>,
+after which they are deleted automatically.
+Payments are processed by the Apple App Store / Google Play; we do not collect payment-method details.
 We do not sell your data or share it for advertising. You may request deletion of your account and associated
 data at any time by emailing dkwlvj@gmail.com with your login ID; we process such requests within 7 business days.
 Data is retained while your account is active and deleted afterward, except where law requires retention. Traffic and credentials are protected in transit using standard
 encryption (TLS/QUIC). The app is not directed to children under 14. Contact: dkwlvj@gmail.com.</p>
-<p class="muted">Last updated: 2026-06-18</p>
+<p class="muted">Last updated: 2026-12-19</p>
 </body>
 </html>
