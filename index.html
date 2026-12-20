@@ -1,112 +1,124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AzitX 개인정보처리방침</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>개인정보 처리방침 · AzitX</title>
+<link rel="icon" href="https://azit-x.com/favicon.svg" type="image/svg+xml">
 <style>
- body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
-   max-width:760px;margin:0 auto;padding:32px 20px;line-height:1.7;color:#1a1a1a}
- h1{font-size:1.6rem} h2{font-size:1.15rem;margin-top:2em;border-bottom:1px solid #eee;padding-bottom:.3em}
- code{background:#f3f3f3;padding:1px 5px;border-radius:4px} .muted{color:#666;font-size:.9rem}
- ul{padding-left:1.2em}
+  :root { --bg: #fff; --ink: #1d1d1f; --sub: #6e6e73; --line: #e8e8ed; --tile: #f5f5f7; --blue: #2f6fee; --link: #2a62d9;
+    --nav-bg: rgb(255 255 255 / 72%); --nav-line: rgb(0 0 0 / 8%); }
+  @media (prefers-color-scheme: dark) { :root { --bg: #000; --ink: #f5f5f7; --sub: #a1a1a6; --line: #2c2c2e; --tile: #1c1c1e; --blue: #3b7cf2; --link: #6aa2ff;
+    --nav-bg: rgb(22 22 23 / 72%); --nav-line: rgb(255 255 255 / 10%); } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.65; word-break: keep-all; -webkit-font-smoothing: antialiased;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", "Noto Sans KR", sans-serif; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 22px; }
+  .lnav { position: sticky; top: 0; height: 52px; background: var(--nav-bg); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid var(--nav-line); z-index: 5; }
+  .lnav .wrap { display: flex; align-items: center; height: 100%; gap: 20px; }
+  .lnav .name { font-size: 21px; font-weight: 600; letter-spacing: -0.02em; margin-right: auto; }
+  .lnav .buy { padding: 5px 13px; border-radius: 999px; background: var(--blue); color: #fff; font-size: 13px; }
+  .x { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-weight: 400; font-size: 1.16em; }
+  main { padding: 56px 0 90px; }
+  h1 { margin: 0 0 8px; font-size: clamp(34px, 6vw, 48px); letter-spacing: -0.04em; line-height: 1.1; }
+  .lead { margin: 0 0 8px; color: var(--sub); font-size: 17px; }
+  .date { margin: 0 0 32px; color: var(--sub); font-size: 14px; }
+  h2 { margin: 36px 0 10px; font-size: 20px; letter-spacing: -0.02em; }
+  ol, ul { margin: 0; padding-left: 1.3em; }
+  li { margin: 7px 0; }
+  li b, p b { color: var(--ink); }
+  p, li { color: var(--sub); font-size: 16px; }
+  p { margin: 8px 0; }
+  .box { margin: 24px 0; padding: 20px 22px; border-radius: 18px; background: var(--tile); }
+  .box p { margin: 0; }
+  .link { color: var(--link); }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-top: 1px solid var(--line); color: var(--sub); }
+  th { color: var(--ink); font-weight: 600; white-space: nowrap; }
+  footer { border-top: 1px solid var(--line); padding: 20px 0 40px; color: var(--sub); font-size: 12px; }
+  footer p { margin: 2px 0; font-size: 12px; }
 </style>
 </head>
 <body>
-<h1>개인정보처리방침 — AzitX</h1>
-<p class="muted">최종 업데이트: 2026년 12월 19일</p>
+<div class="lnav"><div class="wrap"><a class="name" href="https://azit-x.com/">Azit <span class="x">x</span></a><a class="buy" href="https://azit-x.com/#start">VPN 연결</a></div></div>
+<main class="wrap">
+  <h1>개인정보 처리방침</h1>
+  <p class="lead">AzitX(앱과 웹사이트 azit-x.com)가 어떤 정보를 왜 처리하고 언제 지우는지 적었습니다.</p>
+  <p class="date">최종 업데이트: 2026년 12월 21일</p>
+  <p>운영: 아지트(대표 송영배) · 앱 이름: AzitX · 앱 개발자 표기: SongYeongbae · 웹사이트: https://azit-x.com · 문의: <a class="link" href="mailto:timeszero3709@gmail.com">timeszero3709@gmail.com</a></p>
+  <p>AzitX는 이용자의 인터넷 통신을 암호화된 통로로 회사 서버까지 전달하는 VPN 서비스입니다.</p>
 
-<p>본 방침은 <b>AzitX</b>(이하 "본 앱") 앱의 VPN 서비스 이용 시 수집·이용되는
-개인정보의 처리에 관한 내용을 설명합니다. 본 앱은 사용자의 인터넷 트래픽을 암호화된
-경로로 중계하는 VPN 클라이언트입니다.</p>
+  <h2>1. 처리하는 정보</h2>
+  <table>
+    <tr><th>계정 정보</th><td>로그인 아이디, 인증 열쇠 — 로그인, 이용권 상태 확인, 동시 연결 제한</td></tr>
+    <tr><th>기기 정보</th><td>기기 식별자, 기기 모델·이름, 운영체제 종류와 버전, 앱 버전 — 기기별 연결 관리, 부정 사용 방지</td></tr>
+    <tr><th>이용 기록</th><td>연결 상태, 연결·해제 시각, 연결 횟수(연결 버튼을 누른 횟수 포함), 주고받은 데이터 양(바이트 수) — 서비스 운영, 사용량 측정</td></tr>
+    <tr><th>진단 기록</th><td>연결·해제 사유, 네트워크 전환, 앱의 메모리 사용량, 연결 엔진의 경고·오류, 영상 서비스 연결 횟수(사이트 이름 없이 횟수만) — 연결 품질 분석, 문제 해결. 연결 중 자동으로 전송됩니다.</td></tr>
+    <tr><th>설치된 VPN 앱 이름 (안드로이드)</th><td>다른 앱이나 시스템이 VPN 연결을 끊었을 때에 한해, 기기에 설치된 VPN 기능이 있는 앱의 이름 — 연결이 끊긴 원인 분석</td></tr>
+    <tr><th>직접 보내는 로그 (안드로이드)</th><td>앱의 "로그 보내기"를 직접 누른 경우에만, 위 진단 기록 전체와 앱별 연결 횟수(앱 이름 포함), 영상 서비스 연결 기록 — 문제 해결</td></tr>
+    <tr><th>이용권·결제 기록</th><td>이용권 구매와 쿠폰 사용 내역(상품, 금액, 일시, 앱 마켓 또는 결제대행사의 주문·거래 번호) — 이용권 지급, 환불, 관리</td></tr>
+    <tr><th>웹사이트 이용 기록</th><td>로그인 실패 기록(접속 IP 주소, 입력한 아이디, 시각) — 비밀번호 무작위 대입 방지. 하루가 지나면 지웁니다.</td></tr>
+    <tr><th>문의 내용</th><td>"긴급 요청", "건의 사항", 메일로 보내신 글과 그때의 기기 정보 — 문의 처리</td></tr>
+  </table>
+  <p>웹사이트에서 로그인할 때 입력한 아이디와 비밀번호는 회원 서버로 전달만 하고 웹사이트는 저장하지 않습니다. 로그인 상태를 유지하기 위한 열쇠는 이용자의 브라우저에 저장되며, 로그아웃하면 지워집니다.</p>
 
-<p><b>앱 이름</b>: AzitX &middot; <b>개발자</b>: SongYeongbae &middot; <b>운영 주체</b>: 아지트(Azit) &middot;
-<b>웹사이트</b>: <a href="https://gk-vpn.com">https://gk-vpn.com</a> &middot;
-<b>문의</b>: <a href="mailto:dkwlvj@gmail.com">dkwlvj@gmail.com</a></p>
+  <h2>2. 처리하지 않는 정보와 접속 기록</h2>
+  <p>AzitX는 VPN을 통해 오가는 통신의 내용, 방문한 사이트의 이름, 검색어를 기록하거나 저장하지 않습니다. 통신을 전달만 하고 들여다보지 않습니다.</p>
+  <p>다만 장애 분석과 부정 사용 방지를 위해 VPN 서버의 접속 기록(접속 시각, 계정, 목적지 IP 주소와 포트)을 최대 90일 보관한 뒤 자동으로 지웁니다.</p>
+  <p>카드 번호 같은 결제 수단 정보는 받거나 저장하지 않습니다. 결제는 앱 마켓(Google Play, App Store) 또는 웹사이트의 결제대행사가 처리합니다.</p>
 
-<h2>1. 수집하는 정보</h2>
-<ul>
-  <li><b>계정 정보</b>: 로그인 아이디 및 인증 토큰 — 계정 인증, 이용권 상태 확인, 동시 접속 제한에 사용합니다.</li>
-  <li><b>기기 정보</b>: 기기 식별자, 기기 모델·이름, 운영체제 종류 및 버전, 앱 버전 — 기기별 세션 관리 및 부정 사용 방지에 사용합니다.</li>
-  <li><b>이용 기록</b>: VPN 연결 상태, 연결·해제 시각, 연결 횟수(연결 버튼을 누른 횟수 포함), 송수신 트래픽 용량(바이트 수) — 서비스 운영과 사용량 측정에 사용합니다.</li>
-  <li><b>진단 기록</b>: 연결·해제 사유, 네트워크 전환, 앱의 메모리 사용량, 연결 엔진의 경고·오류, 영상 서비스 연결 횟수(사이트 이름 없이 횟수만) — 연결 품질 분석과 문제 해결에 사용합니다. VPN 연결 중 자동으로 전송됩니다.</li>
-  <li><b>설치된 VPN 앱 이름(안드로이드)</b>: 다른 앱이나 시스템이 VPN 연결을 끊었을 때에 한해, 기기에 설치된 VPN 기능이 있는 앱의 이름 — 연결이 끊긴 원인 분석에 사용합니다.</li>
-  <li><b>직접 보내는 로그(안드로이드)</b>: 앱의 "로그 보내기"를 직접 누른 경우에만, 위 진단 기록 전체와 함께 앱별 연결 횟수(앱 이름 포함)와 영상 서비스(유튜브 등) 연결 기록이 전송됩니다 — 문제 해결에 사용합니다.</li>
-  <li><b>이용권·결제 기록</b>: 이용권 구매와 쿠폰 사용 내역(상품, 일시, 앱 마켓의 주문 번호) — 이용권 지급과 관리에 사용합니다. 결제는 <b>Apple App Store / Google Play</b>를 통해 처리되며, 신용카드 등 결제 수단 정보는 본 앱이 직접 수집·저장하지 않습니다.</li>
-  <li><b>문의 내용</b>: "긴급 요청"과 "건의 사항"으로 보내신 글과 그때의 기기 정보 — 문의 처리에 사용합니다.</li>
-</ul>
+  <h2>3. 이용 목적</h2>
+  <ul>
+    <li>VPN 연결 서비스 제공과 유지</li>
+    <li>계정·이용권 관리, 동시 연결 기기 수 제한</li>
+    <li>사용량 측정, 서비스 안정성 개선, 연결 품질 분석, 부정 사용 방지</li>
+    <li>결제 확인, 환불, 문의 처리</li>
+  </ul>
 
-<h2>2. 수집하지 않는 정보와 접속 기록</h2>
-<p>본 앱은 VPN을 통해 전달되는 사용자의 <b>방문한 사이트의 이름, 검색어, 통신 내용</b>을
-서버에 기록(로깅)하거나 저장하지 않습니다. VPN은 트래픽을 중계만 하며, 그 내용을 들여다보지 않습니다.</p>
-<p>다만 서비스 장애 분석과 부정 사용 방지를 위해 VPN 서버의 <b>접속 기록(접속 시각, 계정, 목적지 IP 주소와 포트)</b>을
-최대 90일 보관한 뒤 자동으로 삭제합니다.</p>
+  <h2>4. 제3자 제공과 처리 위탁</h2>
+  <p>회사는 개인정보를 판매하거나 광고 목적으로 제공하지 않습니다. 법령에 따른 적법한 요청이 있는 경우에만 관련 법을 지켜 제공할 수 있습니다. 서비스 운영을 위해 아래 업체가 정보를 처리합니다.</p>
+  <table>
+    <tr><th>Cloudflare, Inc. (미국)</th><td>웹사이트(azit-x.com) 운영과 회원 서버 연결 중계. 웹사이트 이용 시 접속 IP 주소와 요청 정보가 Cloudflare의 서버를 거쳐 처리됩니다(국외 이전). 회사와 Cloudflare의 서비스 계약 기간 동안 처리됩니다.</td></tr>
+    <tr><th>Google LLC, Apple Inc.</th><td>앱 마켓 결제 처리(앱 안에서 결제한 경우)</td></tr>
+    <tr><th>결제대행사</th><td>웹사이트 결제 처리. 업체가 정해지면 이 자리에 이름을 적습니다.</td></tr>
+  </table>
+  <p>회원 정보와 이용 기록은 회사가 직접 운영하는 서버에서 처리합니다.</p>
 
-<h2>3. 정보의 이용 목적</h2>
-<ul>
-  <li>VPN 연결 서비스 제공 및 유지</li>
-  <li>계정·이용권 관리 및 동시 접속 기기 수 제한</li>
-  <li>사용량 측정 및 이용권 관리</li>
-  <li>서비스 안정성 개선, 연결 품질 분석 및 부정 사용 방지</li>
-  <li>문의 처리</li>
-</ul>
+  <h2>5. 보관과 파기</h2>
+  <ul>
+    <li>계정 정보와 이용 기록은 계정이 있는 동안 보관하고, 계정 삭제나 목적 달성 시 지체 없이 지웁니다.</li>
+    <li>VPN 서버 접속 기록: 최대 90일. 진단 기록: 기기마다 최근 400개까지. 웹사이트 로그인 실패 기록: 하루.</li>
+    <li>결제·거래 기록은 전자상거래 관련 법령에 따라 5년간 보관한 뒤 지웁니다.</li>
+  </ul>
 
-<h2>4. 정보의 공유</h2>
-<p>본 앱은 수집한 정보를 제3자에게 판매하거나 광고 목적으로 제공하지 않습니다.
-정보는 서비스 운영에 필요한 자체 서버 인프라에서만 처리되며, 결제 처리는 앱 마켓
-(Apple/Google)을 통해 이루어집니다. 법령에 따른 적법한 요청이 있는 경우에 한해
-관련 법률을 준수하여 제공될 수 있습니다.</p>
+  <h2>6. 이용자의 권리와 계정 삭제</h2>
+  <p>이용자는 언제든 자기 개인정보의 열람, 정정, 삭제, 처리 정지를 요구할 수 있습니다. 로그인 아이디를 적어 <a class="link" href="mailto:timeszero3709@gmail.com">timeszero3709@gmail.com</a>으로 보내 주시면 본인 확인 뒤 영업일 기준 7일 안에 처리합니다.</p>
+  <p>계정을 삭제하면 계정 정보, 기기 정보, 이용 기록, 진단 기록, 문의 내용 등 회사가 보관 중인 개인정보를 영구 삭제합니다. 법령이 보관을 요구하는 결제·거래 기록만 그 기간 동안 보관합니다.</p>
 
-<h2>5. 보관 및 파기</h2>
-<p>수집된 정보는 서비스 제공 및 계정 유지에 필요한 기간 동안 보관하며, 계정 해지 또는
-이용 목적 달성 시 지체 없이 파기합니다. 단, 관련 법령에서 일정 기간 보관을 요구하는
-경우 해당 기간 동안 보관합니다. VPN 서버의 접속 기록은 최대 90일 보관하고, 진단 기록은 기기마다
-최근 기록 400개까지만 보관합니다(그보다 오래된 것은 자동으로 삭제됩니다).</p>
+  <h2>7. 안전성 확보</h2>
+  <p>통신과 인증 정보는 전송 구간에서 표준 암호화(TLS/QUIC)로 보호합니다. 비밀번호는 원문이 아닌 해시 값으로만 저장합니다. 서버 접근은 운영자에게만 허용합니다.</p>
 
-<h2 id="delete">6. 계정 및 데이터 삭제</h2>
-<p><b>AzitX</b> 앱(개발자: SongYeongbae · 운영 주체: 아지트(Azit))의 사용자는 언제든지
-본인 계정 및 관련 데이터의 삭제를 요청할 수 있습니다.</p>
-<ul>
-  <li><b>요청 방법</b>: <a href="mailto:dkwlvj@gmail.com?subject=계정 삭제 요청">dkwlvj@gmail.com</a> 으로
-      가입 시 사용한 <b>로그인 아이디</b>와 함께 "계정 삭제 요청"을 보내주시면, 본인 확인 후
-      영업일 기준 7일 이내에 처리합니다.</li>
-  <li><b>삭제되는 데이터</b>: 계정 정보(로그인 아이디, 인증 토큰), 기기 정보, 이용 기록, 진단 기록, 문의 내용 등
-      본 앱이 보관 중인 모든 개인정보가 영구 삭제됩니다.</li>
-  <li><b>보관되는 데이터</b>: 관련 법령에서 일정 기간 보관을 요구하는 정보(예: 전자상거래 관련 법령에 따른
-      결제·거래 기록)는 해당 법정 보관 기간 동안만 보관한 뒤 지체 없이 파기하며, 그 외 데이터는 추가 보관하지 않습니다.</li>
-</ul>
+  <h2>8. 아동의 개인정보</h2>
+  <p>AzitX는 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 일부러 수집하지 않습니다.</p>
 
-<h2>7. 보안</h2>
-<p>사용자 트래픽 및 인증 정보는 전송 구간에서 표준 암호화 프로토콜(TLS/QUIC)로 보호됩니다.</p>
+  <h2>9. 개인정보 보호책임자</h2>
+  <p>송영배 (대표) · <a class="link" href="mailto:timeszero3709@gmail.com">timeszero3709@gmail.com</a> · 010-2280-3709</p>
+  <p>개인정보 침해에 대한 신고나 상담은 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr)에도 할 수 있습니다.</p>
 
-<h2>8. 아동의 개인정보</h2>
-<p>본 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
+  <h2>10. 방침의 변경</h2>
+  <p>이 방침은 법령이나 서비스가 바뀌면 고칠 수 있으며, 고칠 때는 이 페이지와 앱 공지로 알립니다. 같은 내용이 <a class="link" href="https://azit-x.com/privacy/">https://azit-x.com/privacy/</a>에 게시됩니다.</p>
 
-<h2>9. 방침의 변경</h2>
-<p>본 방침은 법령 또는 서비스 변경에 따라 개정될 수 있으며, 변경 시 본 페이지를 통해 공지합니다.</p>
-
-<h2>10. 문의처</h2>
-<p>개인정보 관련 문의: <a href="mailto:dkwlvj@gmail.com">dkwlvj@gmail.com</a></p>
-
-<hr>
-<h2 id="en">Privacy Policy (English summary)</h2>
-<p><b>AzitX</b> (app name) is a VPN app developed by <b>SongYeongbae</b> (operated under the brand <b>Azit</b>; website <a href="https://gk-vpn.com">https://gk-vpn.com</a>), matching the developer and listing on the Google Play Store and Apple App Store. AzitX is a VPN client that relays user internet traffic over an encrypted tunnel.
-We collect <b>account identifiers and an auth token</b> (for login, access-pass status, and concurrent-device limits),
-<b>device information</b> (device ID, model, OS version, app version), <b>usage records</b> (connection state and times,
-number of connections, and traffic volume in bytes), and <b>diagnostic records</b> sent automatically while connected
-(connect/disconnect reasons, network changes, app memory use, engine warnings and errors, and a per-minute count of video-service
-connections without site names). On Android, when another app or the system stops the VPN, we also record the <b>names of installed
-apps that have VPN capability</b>; and only if you tap "Send logs" yourself, the full diagnostic log including per-app connection
-counts (with app names) and video-service connection records is sent. We keep <b>pass purchase and coupon records</b>
-(product, time, store order number) and the text of <b>support and suggestion messages</b> you send.
-We do <b>not</b> log or inspect the contents of your traffic, the names of sites you visit, or search queries. For outage analysis
-and abuse prevention, the VPN server keeps <b>connection logs (time, account, destination IP address and port) for up to 90 days</b>,
-after which they are deleted automatically.
-Payments are processed by the Apple App Store / Google Play; we do not collect payment-method details.
-We do not sell your data or share it for advertising. You may request deletion of your account and associated
-data at any time by emailing dkwlvj@gmail.com with your login ID; we process such requests within 7 business days.
-Data is retained while your account is active and deleted afterward, except where law requires retention. Traffic and credentials are protected in transit using standard
-encryption (TLS/QUIC). The app is not directed to children under 14. Contact: dkwlvj@gmail.com.</p>
-<p class="muted">Last updated: 2026-12-19</p>
+  <h2>Privacy Policy (English summary)</h2>
+  <p>AzitX (app developer listed as SongYeongbae, operated by Azit; website https://azit-x.com) is a VPN service that relays your traffic over an encrypted tunnel to our servers. We process account identifiers and an auth token, device information, usage records (connection state and times, number of connections, traffic volume), diagnostic records sent while connected (without site names), on Android the names of installed VPN-capable apps when another app or the system stops the VPN, logs you send yourself, pass purchase and coupon records, website login-failure records (IP address, entered ID, time; deleted after one day), and support messages.</p>
+  <p>We do not log or inspect the contents of your traffic, the names of sites you visit, or search queries. VPN server connection logs (time, account, destination IP and port) are kept for up to 90 days. We never receive card details; payments are processed by Google Play, the App Store, or our website payment provider. The website runs on Cloudflare, Inc. (USA). Payment records are kept for 5 years as required by Korean e-commerce law. We do not sell your data or share it for advertising. To access, correct, or delete your data, email timeszero3709@gmail.com with your login ID; we respond within 7 business days. Not directed to children under 14. Last updated: 2026-12-21.</p>
+</main>
+<footer><div class="wrap">
+  <p>상호 아지트 · 대표 송영배 · 사업자등록번호 868-48-01052 · 통신판매업 신고 2025-경북경산-0020</p>
+  <p>대구광역시 서구 북비산로65길 3, 202호(비산동) · 고객센터 010-2280-3709 · timeszero3709@gmail.com</p>
+  <p><a href="https://azit-x.com/terms/">이용약관</a> · <a href="https://azit-x.com/refund/">환불 규정</a> · <a href="https://azit-x.com/privacy/">개인정보 처리방침</a></p>
+  <p>Copyright © 2026 Azit X. All rights reserved.</p>
+</div></footer>
 </body>
 </html>
